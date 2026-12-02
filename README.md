@@ -2,7 +2,7 @@
 
 Aplicação desktop com interface gráfica desenvolvida em **Java (POO + Java Swing)** para a disciplina de **Análise e Projeto de Sistemas (Avaliação 3 — IFPB)**.
 
-> **Equipe:** Arthur Henrique, Pedro Emanuel e Gustavo Davi
+> **Equipe:** Arthur Henrique, Lauro Gabriel, Pedro Emanuel e Gustavo Davi
 
 ---
 
