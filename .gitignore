@@ -1,0 +1,20 @@
+# Arquivos compilados
+out/
+bin/
+*.class
+*.jar
+
+# Base de dados local gerada em tempo de execução
+badplay_dados.dat
+
+# Arquivos de IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
