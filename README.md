@@ -2,7 +2,7 @@
 
 Aplicação desktop com interface gráfica desenvolvida em **Java (POO + Java Swing)** para a disciplina de **Análise e Projeto de Sistemas (Avaliação 3 — IFPB)**.
 
-> **Equipe:** Arthur Henrique, Lauro Gabriel, Pedro Emanuel e Gustavo Davi
+> **Equipe:** Arthur Henrique, Gustavo Davi, Lauro Gabriel e Pedro Emanuel
 
 ---
 
@@ -96,6 +96,12 @@ aps/
 | **RF10** | Avaliar conteúdo | Nota de 1 a 5; nova avaliação do mesmo usuário substitui a anterior. |
 | **RF11** | Gerenciar listas de desejo | Criar/excluir lista, adicionar/remover conteúdos sem duplicidade na mesma lista. |
 | **RF12** | Recomendações | Liga um usuário a um conteúdo com motivo obrigatório. |
+
+---
+
+## Documentação
+
+Os documentos de visão, casos de uso, classes, sequências e atividades estão na pasta [documentacao](documentacao/README.md), com os PDFs e os arquivos editáveis.
 
 ---
 

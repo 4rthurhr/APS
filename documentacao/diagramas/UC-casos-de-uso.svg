@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1180" height="710" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1180 710" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1180" height="710"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-710)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="190" y="30" width="810" height="665" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="212" y="665.0" style="font-family: Arial-Bold; font-size: 22px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1330) scale(1,-1)">BadPlay</text>
+			<text x="356.49169921875" y="628.0" style="font-family: Arial-Bold; font-size: 18px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1256) scale(1,-1)">Usuário</text>
+			<text x="728.494140625" y="628.0" style="font-family: Arial-Bold; font-size: 18px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1256) scale(1,-1)">Administrador</text>
+			<polyline points="90 585, 255 585" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="90 285, 255 515" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="90 285, 255 445" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="90 285, 255 375" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="90 285, 255 305" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="90 285, 255 235" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="90 285, 255 165" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="1090 370, 935 560" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="1090 370, 935 473" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="1090 370, 935 386" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="1090 370, 935 299" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="1090 370, 935 212" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="90 285, 150 285, 150 75, 425 75" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="1090 370, 1038 370, 1038 75, 755 75" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<ellipse cx="80.0" cy="640.0" rx="12.0" ry="12.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polyline points="80 628, 80 585" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="56 612, 104 612" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="80 585, 60 559" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="80 585, 100 559" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="45.48095703124999" y="535.0" style="font-family: Arial; font-size: 18px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1070) scale(1,-1)">Visitante</text>
+			<ellipse cx="80.0" cy="340.0" rx="12.0" ry="12.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polyline points="80 328, 80 285" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="56 312, 104 312" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="80 285, 60 259" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="80 285, 100 259" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="48.98779296875" y="235.0" style="font-family: Arial; font-size: 18px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,470) scale(1,-1)">Usuário</text>
+			<ellipse cx="1100.0" cy="425.0" rx="12.0" ry="12.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polyline points="1100 413, 1100 370" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="1076 397, 1124 397" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="1100 370, 1080 344" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polyline points="1100 370, 1120 344" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="1044.4794921875" y="320.0" style="font-family: Arial; font-size: 18px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,640) scale(1,-1)">Administrador</text>
+			<ellipse cx="400.0" cy="585.0" rx="145.0" ry="27.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="380.8251953125" y="591.0" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1182) scale(1,-1)">UC01</text>
+			<text x="332.43994140625" y="570.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1140) scale(1,-1)">Cadastrar usuário</text>
+			<ellipse cx="400.0" cy="515.0" rx="145.0" ry="27.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="380.8251953125" y="521.0" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1042) scale(1,-1)">UC02</text>
+			<text x="312.5927734375" y="500.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1000) scale(1,-1)">Assinar ou trocar plano</text>
+			<ellipse cx="400.0" cy="445.0" rx="145.0" ry="27.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="380.8251953125" y="451.0" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,902) scale(1,-1)">UC03</text>
+			<text x="329.123779296875" y="430.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,860) scale(1,-1)">Consultar catálogo</text>
+			<ellipse cx="400.0" cy="375.0" rx="145.0" ry="27.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="380.8251953125" y="381.0" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,762) scale(1,-1)">UC04</text>
+			<text x="316.855224609375" y="360.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,720) scale(1,-1)">Registrar visualização</text>
+			<ellipse cx="400.0" cy="305.0" rx="145.0" ry="27.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="380.8251953125" y="311.0" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,622) scale(1,-1)">UC05</text>
+			<text x="336.681640625" y="290.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,580) scale(1,-1)">Avaliar conteúdo</text>
+			<ellipse cx="400.0" cy="235.0" rx="145.0" ry="27.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="380.8251953125" y="241.0" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,482) scale(1,-1)">UC06</text>
+			<text x="301.72705078125" y="220.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,440) scale(1,-1)">Gerenciar listas de desejo</text>
+			<ellipse cx="400.0" cy="165.0" rx="145.0" ry="27.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="380.8251953125" y="171.0" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,342) scale(1,-1)">UC07</text>
+			<text x="300.78076171875" y="150.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,300) scale(1,-1)">Consultar recomendações</text>
+			<ellipse cx="790.0" cy="560.0" rx="145.0" ry="27.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="770.8251953125" y="566.0" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1132) scale(1,-1)">UC08</text>
+			<text x="718.181640625" y="545.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1090) scale(1,-1)">Gerenciar catálogo</text>
+			<ellipse cx="790.0" cy="473.0" rx="145.0" ry="27.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="770.8251953125" y="479.0" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,958) scale(1,-1)">UC09</text>
+			<text x="725.2705078125" y="458.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,916) scale(1,-1)">Gerenciar planos</text>
+			<ellipse cx="790.0" cy="386.0" rx="145.0" ry="27.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="770.8251953125" y="392.0" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,784) scale(1,-1)">UC10</text>
+			<text x="719.60107421875" y="371.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,742) scale(1,-1)">Gerenciar gêneros</text>
+			<ellipse cx="790.0" cy="299.0" rx="145.0" ry="27.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="770.8251953125" y="305.0" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,610) scale(1,-1)">UC11</text>
+			<text x="698.82421875" y="284.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,568) scale(1,-1)">Cadastrar administrador</text>
+			<ellipse cx="790.0" cy="212.0" rx="145.0" ry="27.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="770.8251953125" y="218.0" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,436) scale(1,-1)">UC12</text>
+			<text x="696.927490234375" y="197.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,394) scale(1,-1)">Registrar recomendação</text>
+			<ellipse cx="590.0" cy="75.0" rx="165.0" ry="27.0" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="570.8251953125" y="80.0" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,160) scale(1,-1)">UC13</text>
+			<text x="523.390380859375" y="59.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,118) scale(1,-1)">Entrar no sistema</text>
+		</g>
+	</g>
+</svg>

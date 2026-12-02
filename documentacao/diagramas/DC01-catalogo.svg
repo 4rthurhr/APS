@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1100" height="760" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1100 760" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1100" height="760"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-760)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="20" y="588" width="240" height="132" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="20" y="684" width="240" height="36" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,93%,93%); fill-rule: evenodd;"/>
+			<text x="75.0771484375" y="696.0" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1392) scale(1,-1)">Administrador</text>
+			<text x="30" y="662.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1324) scale(1,-1)">- id: Long</text>
+			<text x="30" y="641.6" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1283) scale(1,-1)">- nome: String</text>
+			<text x="30" y="621.2" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1242) scale(1,-1)">- email: String</text>
+			<text x="30" y="600.8" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1201) scale(1,-1)">- senha: String</text>
+			<rect x="360" y="567" width="350" height="158" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="360" y="689" width="350" height="36" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,93%,93%); fill-rule: evenodd;"/>
+			<text x="443.68310546875" y="701.0" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1402) scale(1,-1)">Conteudo {abstrata}</text>
+			<text x="370" y="667.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1334) scale(1,-1)">- id: Long</text>
+			<text x="370" y="646.6" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1293) scale(1,-1)">- titulo: String</text>
+			<text x="370" y="626.2" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1252) scale(1,-1)">- descricao: String</text>
+			<text x="370" y="605.8" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1211) scale(1,-1)">- tipo: TipoConteudo</text>
+			<polyline points="360 595, 710 595" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="370" y="572.0" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1144) scale(1,-1)">+ getResumoDetalhes(): String</text>
+			<rect x="850" y="605" width="220" height="110" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="850" y="679" width="220" height="36" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,93%,93%); fill-rule: evenodd;"/>
+			<text x="926.74072265625" y="691.0" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1382) scale(1,-1)">Genero</text>
+			<text x="860" y="657.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1314) scale(1,-1)">- id: Long</text>
+			<text x="860" y="636.6" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1273) scale(1,-1)">- nome: String</text>
+			<text x="860" y="616.2" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1232) scale(1,-1)">- descricao: String</text>
+			<rect x="240" y="331" width="285" height="114" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="240" y="409" width="285" height="36" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,93%,93%); fill-rule: evenodd;"/>
+			<text x="357.687744140625" y="421.0" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,842) scale(1,-1)">Filme</text>
+			<text x="250" y="387.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,774) scale(1,-1)">- urlFilme: String</text>
+			<text x="250" y="366.6" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,733) scale(1,-1)">- duracao: int</text>
+			<polyline points="240 359, 525 359" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="250" y="336.0" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,672) scale(1,-1)">+ getResumoDetalhes(): String</text>
+			<rect x="650" y="309" width="330" height="136" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="650" y="409" width="330" height="36" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,93%,93%); fill-rule: evenodd;"/>
+			<text x="791.76025390625" y="421.0" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,842) scale(1,-1)">Serie</text>
+			<text x="660" y="387.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,774) scale(1,-1)"></text>
+			<polyline points="650 403, 980 403" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="660" y="380.0" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,760) scale(1,-1)">+ adicionarTemporada(t)</text>
+			<text x="660" y="360.8" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,721) scale(1,-1)">+ removerTemporada(t)</text>
+			<text x="660" y="341.6" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,683) scale(1,-1)">+ getTotalEpisodios(): int</text>
+			<text x="660" y="322.4" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,644) scale(1,-1)">+ getResumoDetalhes(): String</text>
+			<rect x="590" y="121" width="230" height="114" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="590" y="199" width="230" height="36" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,93%,93%); fill-rule: evenodd;"/>
+			<text x="653.793701171875" y="211.0" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,422) scale(1,-1)">Temporada</text>
+			<text x="600" y="177.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,354) scale(1,-1)">- numeroTemporada: int</text>
+			<polyline points="590 171, 820 171" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="600" y="148.0" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,296) scale(1,-1)">+ adicionarEpisodio(e)</text>
+			<text x="600" y="128.8" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,257) scale(1,-1)">+ removerEpisodio(e)</text>
+			<rect x="875" y="103" width="210" height="132" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="875" y="199" width="210" height="36" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,93%,93%); fill-rule: evenodd;"/>
+			<text x="939.889404296875" y="211.0" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,422) scale(1,-1)">Episodio</text>
+			<text x="885" y="177.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,354) scale(1,-1)">- nomeEpisodio: String</text>
+			<text x="885" y="156.6" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,313) scale(1,-1)">- numeroEpisodio: int</text>
+			<text x="885" y="136.2" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,272) scale(1,-1)">- duracao: int</text>
+			<text x="885" y="115.80000000000001" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,231) scale(1,-1)">- urlEpisodio: String</text>
+			<polyline points="260 655, 360 655" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="275" y="664.0" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1328) scale(1,-1)">1</text>
+			<text x="320" y="664.0" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1328) scale(1,-1)">0..*</text>
+			<polyline points="710 650, 850 650" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="722" y="660.0" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1320) scale(1,-1)">0..*</text>
+			<text x="805" y="660.0" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1320) scale(1,-1)">0..*</text>
+			<text x="284" y="677.0" style="font-family: Arial; font-size: 14px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1354) scale(1,-1)">mantém</text>
+			<text x="745" y="672.0" style="font-family: Arial; font-size: 14px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1344) scale(1,-1)">gêneros</text>
+			<polyline points="382 445, 382 490, 520 490, 520 567" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polygon points="524.2836 556.8683, 520 567, 515.7164 556.8683" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polyline points="815 445, 815 490, 560 490, 560 567" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<polygon points="564.2836 556.8683, 560 567, 555.7164 556.8683" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polygon points="720 309, 730 315.5, 740 309, 730 302.5" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,0%,0%); fill-rule: evenodd;"/>
+			<polyline points="730 303, 730 235" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="743" y="275.0" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,550) scale(1,-1)">1</text>
+			<text x="743" y="245.0" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,490) scale(1,-1)">0..*</text>
+			<polygon points="810 188, 820 194.5, 830 188, 820 181.5" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,0%,0%); fill-rule: evenodd;"/>
+			<polyline points="830 188, 875 188" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="836" y="198.0" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,396) scale(1,-1)">1</text>
+			<text x="846" y="165.0" style="font-family: Arial; font-size: 16px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,330) scale(1,-1)">0..*</text>
+		</g>
+	</g>
+</svg>
