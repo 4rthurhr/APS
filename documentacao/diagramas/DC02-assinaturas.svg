@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1100" height="620" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1100 620" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1100" height="620"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-620)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="25" y="411" width="270" height="154" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="25" y="529" width="270" height="36" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,93%,93%); fill-rule: evenodd;"/>
+			<text x="124.630126953125" y="541.0" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1082) scale(1,-1)">Usuario</text>
+			<text x="35" y="507.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1014) scale(1,-1)">- id: Long</text>
+			<text x="35" y="486.6" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,973) scale(1,-1)">- nome: String</text>
+			<text x="35" y="466.2" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,932) scale(1,-1)">- email: String</text>
+			<text x="35" y="445.8" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,891) scale(1,-1)">- senha: String</text>
+			<text x="35" y="425.4" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,850) scale(1,-1)">- dataNascimento: LocalDate</text>
+			<rect x="425" y="433" width="330" height="132" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="425" y="529" width="330" height="36" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,93%,93%); fill-rule: evenodd;"/>
+			<text x="540.899658203125" y="541.0" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1082) scale(1,-1)">Assinatura</text>
+			<text x="435" y="507.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1014) scale(1,-1)">- id: Long</text>
+			<text x="435" y="486.6" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,973) scale(1,-1)">- dataInicio: LocalDate</text>
+			<text x="435" y="466.2" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,932) scale(1,-1)">- dataFim: LocalDate</text>
+			<text x="435" y="445.8" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,891) scale(1,-1)">- status: StatusAssinatura</text>
+			<rect x="865" y="455" width="210" height="110" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="865" y="529" width="210" height="36" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,93%,93%); fill-rule: evenodd;"/>
+			<text x="944.134765625" y="541.0" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1082) scale(1,-1)">Plano</text>
+			<text x="875" y="507.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,1014) scale(1,-1)">- id: Long</text>
+			<text x="875" y="486.6" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,973) scale(1,-1)">- tipo: TipoPlano</text>
+			<text x="875" y="466.2" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,932) scale(1,-1)">- valor: BigDecimal</text>
+			<polyline points="295 485, 425 485" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="310" y="495.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,990) scale(1,-1)">1</text>
+			<text x="380" y="495.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,990) scale(1,-1)">0..*</text>
+			<polyline points="755 485, 865 485" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="768" y="495.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,990) scale(1,-1)">0..*</text>
+			<text x="842" y="495.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,990) scale(1,-1)">1</text>
+			<rect x="25" y="145" width="300" height="110" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="25" y="219" width="300" height="36" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,93%,93%); fill-rule: evenodd;"/>
+			<text x="94.76025390625" y="231.0" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,462) scale(1,-1)">DadosPagamento</text>
+			<text x="35" y="197.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,394) scale(1,-1)">- numeroCartao: String</text>
+			<text x="35" y="176.6" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,353) scale(1,-1)">- nomeTitular: String</text>
+			<text x="35" y="156.2" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,312) scale(1,-1)">- cvv: String</text>
+			<rect x="425" y="145" width="330" height="110" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="425" y="219" width="330" height="36" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,93%,93%); fill-rule: evenodd;"/>
+			<text x="441.650634765625" y="231.0" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,462) scale(1,-1)">«enumeration» StatusAssinatura</text>
+			<text x="435" y="197.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,394) scale(1,-1)">ATIVA</text>
+			<text x="435" y="176.6" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,353) scale(1,-1)">CANCELADA</text>
+			<text x="435" y="156.2" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,312) scale(1,-1)">EXPIRADA</text>
+			<rect x="865" y="145" width="210" height="110" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="865" y="219" width="210" height="36" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,93%,93%); fill-rule: evenodd;"/>
+			<text x="885.543701171875" y="231.0" style="font-family: Arial-Bold; font-size: 19px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,462) scale(1,-1)">«enum» TipoPlano</text>
+			<text x="875" y="197.0" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,394) scale(1,-1)">BASICO</text>
+			<text x="875" y="176.6" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,353) scale(1,-1)">PADRAO</text>
+			<text x="875" y="156.2" style="font-family: Arial; font-size: 17px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,312) scale(1,-1)">PREMIUM</text>
+			<polyline points="590 433, 590 255" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 4;"/>
+			<polyline points="585.7164 265.1317, 590 255, 594.2836 265.1317" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="602" y="335.0" style="font-family: Arial; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,670) scale(1,-1)">tipo do status</text>
+			<polyline points="970 457, 970 255" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 4;"/>
+			<polyline points="965.7164 265.1317, 970 255, 974.2836 265.1317" style="stroke: rgb(13%,13%,13%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="982" y="335.0" style="font-family: Arial; font-size: 15px;fill: rgb(13%,13%,13%); stroke:none;" transform="translate(0,670) scale(1,-1)">tipo do plano</text>
+		</g>
+	</g>
+</svg>
